@@ -1,2 +1,2 @@
 cratedb-toolkit>=0.1.1
-pueblo[develop,notebook,testing]>=0.0.19
+pueblo[develop,notebook,testing]>=0.1.1
