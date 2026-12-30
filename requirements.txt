@@ -1,5 +1,5 @@
 # Kaleido is not imported directly, but it is needed for Plotly to render PNGs.
-kaleido<1.4
+kaleido<1.6
 numpy<3
 pandas<3.2
 plotly<7.4
